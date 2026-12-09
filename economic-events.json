@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-09T03:11:41.498Z",
+  "generatedAt": "2026-12-09T19:56:33.867Z",
   "dateRange": {
-    "yesterday": "2026-12-07",
-    "today": "2026-12-08",
-    "tomorrow": "2026-12-09"
+    "yesterday": "2026-12-08",
+    "today": "2026-12-09",
+    "tomorrow": "2026-12-10"
   },
-  "events": []
+  "events": [
+    {
+      "name": "Federal Reserve issues FOMC statement",
+      "date": "2026-12-09",
+      "time": "02:00 PM ET",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve"
+    },
+    {
+      "name": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "date": "2026-12-09",
+      "time": "02:00 PM ET",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve"
+    }
+  ]
 }
