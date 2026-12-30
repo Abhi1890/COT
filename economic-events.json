@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-30T13:38:57.142Z",
+  "generatedAt": "2026-12-30T23:15:12.129Z",
   "dateRange": {
     "yesterday": "2026-12-29",
     "today": "2026-12-30",
     "tomorrow": "2026-12-31"
   },
-  "events": []
+  "events": [
+    {
+      "name": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "date": "2026-12-30",
+      "time": "02:00 PM ET",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve"
+    }
+  ]
 }
