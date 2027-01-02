@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T04:48:33.244Z",
+  "generatedAt": "2027-01-02T12:59:06.265Z",
   "dateRange": {
-    "yesterday": "2026-12-31",
-    "today": "2027-01-01",
-    "tomorrow": "2027-01-02"
+    "yesterday": "2027-01-01",
+    "today": "2027-01-02",
+    "tomorrow": "2027-01-03"
   },
   "events": []
 }
